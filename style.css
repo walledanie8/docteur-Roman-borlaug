@@ -1,0 +1,55 @@
+body {
+    background-color: lightgray;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+main {
+    background-color: white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 0;
+}
+
+h2 {
+    margin-top: 5px;
+    color: gray;
+}
+
+figure {
+    text-align: center;
+}
+
+img {
+    width: 100%;
+    max-width: 700px;
+}
+
+figcaption {
+    font-size: 14px;
+    color: gray;
+    margin-top: 10px;
+}
+
+ul {
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: left;
+}
+
+li {
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+}
